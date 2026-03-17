@@ -1,1 +1,1 @@
-# ara
+# ARA Sinte
